@@ -15,7 +15,7 @@
 全栈工程师，坐标深圳。现在主攻一件事：**把 AI Agent 做进真实的业务系统** —— 能调工具，守得住权限，算得清成本。
 
 - 🧭 **五年半**：前端起步 → 后端与架构 → AI 应用与 Agent，界面、服务、数据、模型一条链路都能扛
-- 🏭 **现在**：在一家上市制造企业做集团级业务平台
+- 🔭 **现在**：用 LangGraph + pydantic-ai 做 Agent 平台（MCP 网关 · 沙箱执行 · Milvus 知识库检索），后端 FastAPI / Spring Boot 3，前端 React 19 / Vue 3
 - 🤖 **工作方式**：Claude Code / Codex 是日常搭档；项目约定和踩坑记录写进 CLAUDE.md、AGENTS.md 与 Agent Skills，让 Agent 按规矩干活
 - 🎯 **擅长**：Agent 工程（工具调用 · MCP · 权限与审计）· RAG 检索 · 后端架构 · 全链路性能调优 · 大规模数据可视化
 - 💌 **联系**：[ita201125@gmail.com](mailto:ita201125@gmail.com)
