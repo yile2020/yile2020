@@ -64,19 +64,52 @@
 
 <br/>
 
-| | |
-| :-- | :-- |
-| **Agent** | `LangGraph` `pydantic-ai` `LangChain` `MCP 网关` `Tool Calling` `沙箱执行` `写操作预演 + 人工确认` `调用审计` `会话记忆压缩` |
-| **RAG** | `Milvus` `Embedding` `按文档结构分块` `稠密 + 稀疏多路检索` `OCR 文档解析` |
-| **AI 协作开发** | `Claude Code` `Codex` `Agent Skills` `CLAUDE.md / AGENTS.md 分层上下文` |
-| **后端 · Python** | `FastAPI` `Pydantic 2` `SQLAlchemy 2（async）` `Alembic` `Celery` `Procrastinate` `Django / DRF` |
-| **后端 · Java** | `Java 17` `Spring Boot 3` `Spring Security` `MyBatis-Plus` `Sa-Token` |
-| **前端** | `React 19` `Vue 3` `TypeScript` `Vite` `TanStack Router / Query / Table` `Tailwind CSS` `shadcn/ui` `zustand` `Pinia` `Tiptap` `Astro` `GSAP` |
-| **可视化** | `ECharts` `AntV X6` `GoJS` `AG-Grid` |
-| **多端** | `Electron` `Expo / React Native` `小程序` |
-| **数据与存储** | `PostgreSQL` `SQL Server` `MySQL` `KingbaseES` `MongoDB` `Redis` `S3 对象存储` |
-| **架构** | `审批流引擎` `RBAC + 行级数据权限` `OAuth2 / OIDC` `事务性 Outbox` `Socket.IO 实时推送` `微前端` `Monorepo（pnpm + turbo）` |
-| **工程与测试** | `Docker` `GitHub Actions` `GitLab CI` `OpenTelemetry` `Prometheus` `uv / ruff` `pytest` `Playwright` |
+<table>
+  <tr>
+    <td nowrap><b>Agent</b></td>
+    <td><kbd>LangGraph</kbd> <kbd>pydantic-ai</kbd> <kbd>LangChain</kbd> <kbd>MCP 网关</kbd> <kbd>Tool Calling</kbd> <kbd>沙箱执行</kbd> <kbd>写操作预演 + 人工确认</kbd> <kbd>调用审计</kbd> <kbd>会话记忆压缩</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>RAG</b></td>
+    <td><kbd>Milvus</kbd> <kbd>Embedding</kbd> <kbd>按文档结构分块</kbd> <kbd>稠密 + 稀疏多路检索</kbd> <kbd>OCR 文档解析</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>AI 协作开发</b></td>
+    <td><kbd>Claude Code</kbd> <kbd>Codex</kbd> <kbd>Agent Skills</kbd> <kbd>CLAUDE.md / AGENTS.md</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>后端 · Python</b></td>
+    <td><kbd>FastAPI</kbd> <kbd>Pydantic 2</kbd> <kbd>SQLAlchemy 2（async）</kbd> <kbd>Alembic</kbd> <kbd>Celery</kbd> <kbd>Procrastinate</kbd> <kbd>Django / DRF</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>后端 · Java</b></td>
+    <td><kbd>Java 17</kbd> <kbd>Spring Boot 3</kbd> <kbd>Spring Security</kbd> <kbd>MyBatis-Plus</kbd> <kbd>Sa-Token</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>前端</b></td>
+    <td><kbd>React 19</kbd> <kbd>Vue 3</kbd> <kbd>TypeScript</kbd> <kbd>Vite</kbd> <kbd>TanStack</kbd> <kbd>Tailwind CSS</kbd> <kbd>shadcn/ui</kbd> <kbd>zustand</kbd> <kbd>Pinia</kbd> <kbd>Tiptap</kbd> <kbd>Astro</kbd> <kbd>GSAP</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>可视化</b></td>
+    <td><kbd>ECharts</kbd> <kbd>AntV X6</kbd> <kbd>GoJS</kbd> <kbd>AG-Grid</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>多端</b></td>
+    <td><kbd>Electron</kbd> <kbd>Expo / React Native</kbd> <kbd>小程序</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>数据与存储</b></td>
+    <td><kbd>PostgreSQL</kbd> <kbd>SQL Server</kbd> <kbd>MySQL</kbd> <kbd>KingbaseES</kbd> <kbd>MongoDB</kbd> <kbd>Redis</kbd> <kbd>S3 对象存储</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>架构</b></td>
+    <td><kbd>审批流引擎</kbd> <kbd>RBAC + 行级数据权限</kbd> <kbd>OAuth2 / OIDC</kbd> <kbd>事务性 Outbox</kbd> <kbd>Socket.IO 实时推送</kbd> <kbd>微前端</kbd> <kbd>Monorepo（pnpm + turbo）</kbd></td>
+  </tr>
+  <tr>
+    <td nowrap><b>工程与测试</b></td>
+    <td><kbd>Docker</kbd> <kbd>GitHub Actions</kbd> <kbd>GitLab CI</kbd> <kbd>OpenTelemetry</kbd> <kbd>Prometheus</kbd> <kbd>uv / ruff</kbd> <kbd>pytest</kbd> <kbd>Playwright</kbd></td>
+  </tr>
+</table>
 
 <br/>
 
