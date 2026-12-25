@@ -32,7 +32,7 @@
 - **权限细到数据行**：同一张表，每个人只看得到自己该看的
 - **改动有兜底**：1600+ 条测试连真实数据库、跑真实浏览器，[测试报告公开](https://yile2020.github.io/fastapi-react-admin/e2e/)
 
-[在线演示](https://fra.wubunan.com) · [文档](https://yile2020.github.io/fastapi-react-admin/)
+[在线演示](https://fra.qihanglabs.com) · [文档](https://yile2020.github.io/fastapi-react-admin/)
 
 **也在维护**：[agent-skills](https://github.com/yile2020/agent-skills)（我自己在用的 Agent Skills） · [helper-scripts](https://github.com/yile2020/helper-scripts)（24 个油猴脚本）
 
